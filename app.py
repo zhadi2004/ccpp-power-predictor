@@ -54,7 +54,11 @@ div[data-testid="stMetric"] {background: white; border: 1px solid #E2E8F0; borde
 /* big tabs */
 div[data-baseweb="tab-list"] {gap: 1.2rem; border-bottom: 2px solid #E2E8F0;}
 button[data-baseweb="tab"] {height: auto; padding: .9rem 1.4rem;}
-button[data-baseweb="tab"] p {font-size: 1.5rem !important; font-weight: 700 !important;}
+button[data-baseweb="tab"] p,
+button[data-baseweb="tab"] [data-testid="stMarkdownContainer"] p {
+    font-size: 1.8rem !important;
+    font-weight: 700 !important;
+}
 button[data-baseweb="tab"][aria-selected="true"], button[data-baseweb="tab"][aria-selected="true"] p {color: #4F46E5 !important;}
 div[data-baseweb="tab-highlight"] {background-color: #4F46E5 !important; height: 4px !important;}
 
